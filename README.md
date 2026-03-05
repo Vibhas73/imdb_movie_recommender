@@ -53,7 +53,7 @@ Using these methods, the project calculates Cosine Similarity to recommend simil
 ### Step 1: Clone the Repository & Setup Environment
 Ensure you have Python installed. Clone this public repository and install the required dependencies:
 ```bash
-git clone <YOUR_GITHUB_REPO_URL_HERE>
+git clone https://github.com/Vibhas73/imdb_movie_recommender.git
 cd imdb_movie_recommender
 pip install -r requirements.txt
 ```
