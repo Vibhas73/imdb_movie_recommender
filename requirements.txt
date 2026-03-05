@@ -1,0 +1,8 @@
+selenium
+webdriver-manager
+pandas
+scikit-learn
+streamlit
+nltk
+matplotlib
+seaborn
