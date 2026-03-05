@@ -34,7 +34,7 @@ def scrape_imdb_2024():
     
     url = "https://www.imdb.com/search/title/?title_type=feature&release_date=2024-01-01,2024-12-31"
     
-    TARGET_MOVIES = 200 # Adjust this to the total number of movies you want
+    TARGET_MOVIES = 2000 # Adjust this to the total number of movies you want
     
     try:
         print("Connecting to IMDb...")
